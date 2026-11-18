@@ -1,0 +1,6 @@
+{
+  "name": "VoltGrid Dispatch — EV Charging Grid Coordinator",
+  "description": "Real-time EV charging station load coordination dashboard with transformer headroom protection, urgency-based priority allocation, and before/after overload telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
